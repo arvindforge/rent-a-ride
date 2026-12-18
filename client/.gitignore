@@ -1,0 +1,15 @@
+# Libraries (rebuilt by npm install)
+node_modules
+
+# Build output (created by npm run build)
+dist
+
+# Secrets - never upload these
+.env
+.env.*
+!.env.example
+
+# Logs and system files
+*.log
+.DS_Store
+Thumbs.db
